@@ -7,11 +7,20 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(
+    return MaterialApp(
       debugShowCheckedModeBanner: false,
       home: Scaffold(
+        backgroundColor: Colors.pink[50], // fondo suave rosa
         body: Center(
-          child: Text('¡Hola Mundo!', style: TextStyle(fontSize: 32)),
+          child: const Text(
+            '¡Hola Mundo!\n Nazareth',
+            textAlign: TextAlign.center,
+            style: TextStyle(
+              fontSize: 36,
+              fontWeight: FontWeight.w500,
+              color: Colors.pinkAccent,
+            ),
+          ),
         ),
       ),
     );
